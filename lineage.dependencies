@@ -12,6 +12,6 @@
   {
     "repository": "android_hardware_motorola",
     "target_path": "hardware/motorola",
-    "branch": "lineage-22.0"
+    "branch": "lineage-24.0"
   }
 ]
